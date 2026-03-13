@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name Business Card</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <h1 class="page-title">Santiago's Virtual Business Card</h1>
+
+  <div class="card-wrapper">
+  <!-- this controls the flip state -->
+  <input type="checkbox" id="flip-toggle" class="flip-toggle" />
+
+  <!-- this is the only thing that flips the card on hover/click -->
+  <label for="flip-toggle" class="flip-control" tabindex="0">
+    Hover or click to flip
+  </label>
+
+  <div class="card" aria-label="Interactive business card">
+    <div class="card-inner">
+
+      <!-- front of card -->
+      <section class="card-face card-front" aria-label="Front side of card">
+        <img class="avatar" src="/santi.JPG" alt="Santiago's Profile Picture" />
+        <h2 class="name">Santiago Tecuanhuey Garcia</h2>
+        <p class="title">4th Year Computer Science Major </p>
+        <p class ="title">Society of Hispanic Professional Engineers President</p>
+
+        <div class="front-actions">
+          <a class="btn" href="https://www.linkedin.com/in/santiago-tecuanhuey-garcia?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn" href="https://github.com/stecuanhuey" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
+
+      <!-- back of card -->
+      <section class="card-face card-back" aria-label="Back side of card">
+        <h2 class="back-heading">About Me</h2>
+        <p class="bio"> I am a interested in Full Stack Development and CyberSecurity. I have prior research experience building a computational biology model and researching tools for LLM Development. I am also part of the Computing Alliance for Hispanic-Serving Institutions and a brother of Phi Iota Alpha Fraternity, Inc.</p>
+
+        <div class="contact">
+          <p><span>Email:</span> stecuanhuey7@gmail.com</p>
+          <p><span>Phone:</span> (323)-365-9241</p>
+        </div>
+
+        <a class="btn cta" href="mailto:stecuanhuey7@gmail.com">Contact Me</a>
+      </section>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
